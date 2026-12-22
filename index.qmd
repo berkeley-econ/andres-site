@@ -43,7 +43,7 @@ Edward G. and Nancy S. Jordan Professor of Economics
 
 - ["Characterizing Optimality in Dynamic Settings: A Monotonicity-based Approach"](papers/HPR-master-submit_main.pdf) (with Zhuokai Huang and Demian Pouzo), June 2026. [Online Appendix](papers/HPR-master-submit_supplemental.pdf)
 
-- ["A Dynamic Theory of Optimal Tariffs"](papers/ITM.pdf) (with Eduardo Davila, Andreas Schaab, and Stacy Yingqi Tan), December 2026.
+- ["A Dynamic Theory of Optimal Tariffs"](papers/ITM2.pdf) (with Eduardo Davila, Andreas Schaab, and Stacy Yingqi Tan), December 2026.
 
 - ["The 2025 Trade War: Dynamic Impacts Across U.S. States and the Global Economy"](papers/RTUVZ_Nov26.pdf) (with Feodora Teti, Mauricio Ulate, Jose P. Vasquez, and Roman Zarate), November 2026. Revise and resubmit at ***Journal of International Economics***.
 
